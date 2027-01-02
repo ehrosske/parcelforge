@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: parcelforge
+
+server:
+  port: ${API_PORT:8080}
