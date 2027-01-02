@@ -1,8 +1,0 @@
-dev/parcelforge/parcel/domain/TrackingNumber.class
-dev/parcelforge/parcel/domain/Parcel.class
-dev/parcelforge/common/api/MetaController.class
-dev/parcelforge/parcel/domain/ParcelStatus.class
-dev/parcelforge/common/api/MetaController$MetaResponse.class
-dev/parcelforge/parcelforge_api/ParcelforgeApiApplication.class
-dev/parcelforge/parcel/domain/InvalidStatusTransitionException.class
-dev/parcelforge/tracking/domain/ShipmentEvent.class
